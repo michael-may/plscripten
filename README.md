@@ -194,7 +194,7 @@ npm test              # runs tools/test.ts natively (Node 24+ type stripping)
 npm run typecheck:tools
 ```
 
-## Uwaga / Note
+## Uwagi / Notes
 
 **EN:** This is a playful-but-real language layer. Type annotations are erased
 (not checked) at run time, matching transpile-only tools. Because member names
